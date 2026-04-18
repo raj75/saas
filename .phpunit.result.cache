@@ -1,0 +1,1 @@
+{"version":2,"defects":{"Tests\\Unit\\InvoiceFlowTest::test_invoice_creation_reduces_stock_and_calculates_totals":8},"times":{"Tests\\Unit\\InvoiceFlowTest::test_invoice_creation_reduces_stock_and_calculates_totals":0.049}}
